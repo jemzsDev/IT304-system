@@ -1,5 +1,3 @@
-cd ~/jamesr-system
-cat > README.md <<'EOF'
 # Library Book Borrowing System
 
 ## Problem
