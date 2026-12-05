@@ -1,4 +1,5 @@
-# Library Book Borrowing System
+# BookWingS
+(Library Book Borrowing System)
 
 ## Problem
 Our school library tracks borrowed books on paper. Books get lost, students borrow too many at once, and nobody knows who has overdue books. This system records every loan and enforces the borrowing rules automatically.
